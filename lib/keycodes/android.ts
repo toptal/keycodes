@@ -59,8 +59,8 @@ export const androidSpecificKeyCodes: Record<string, KeyCodeEvent> = {
   },
   44: {
     key: ',',
-    keyCode: 45,
-    which: 45,
+    keyCode: 44,
+    which: 44,
     code: 'Comma',
     location: 0,
     description: 'comma',
